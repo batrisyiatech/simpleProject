@@ -1,0 +1,1 @@
+I am the output of delete txt file. I am filled inside delete.txt file 
